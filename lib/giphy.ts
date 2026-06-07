@@ -1,0 +1,1 @@
+export const GIPHY_API_KEY = 'ZiaTXt7xgKWYmGtoGbTdPglOXZeZdtVI';
